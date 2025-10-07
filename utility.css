@@ -1,0 +1,34 @@
+.border{
+    border: 2px solid red;
+    margin: 3px;
+}
+.flex{
+    display: flex;
+}
+.justify-content{
+    justify-content: center;
+}
+.items-center{
+    align-items: center;
+}
+.invert{
+    filter: invert(1);
+}
+.bg-grey{
+    background-color: grey;
+}
+.bg-black{
+    background-color: black;
+}
+.border-radius{
+    border-radius: 7px;
+}
+.m-1{
+    margin: 5px;
+}
+.m-2{
+    margin: 2px;
+}
+.p-1{
+    padding: 5px;
+}

@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.right{
+    width: 75vw;
+}
+.left{
+    width: 25vw;
+}
+.home ul li{
+    list-style: none;
+    width: 25px;
+}
+.home{
+    color: white;
+}
